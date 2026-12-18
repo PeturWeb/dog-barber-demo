@@ -29,7 +29,7 @@ img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 h1, h2, h3 { margin: 0; font-weight: 500; }
 h1, h2 { font-family: var(--serif); letter-spacing: -.01em; line-height: 1.02; }
-h1 em, h2 em { font-style: italic; color: var(--rose); }
+h1 em, h2 em { font-style: normal; color: var(--rose); }
 .section--dark h2 em { color: var(--blush-2); }
 p { margin: 0; }
 .wrap { width: min(100% - 2 * var(--gut), var(--wrap)); margin-inline: auto; }
